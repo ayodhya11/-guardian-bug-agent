@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bug Reporter Assistant</title>
+    <style>
+      :root { color-scheme: light; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        width: 260px;
+        font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+        background: #F8FAFC;
+        color: #0F172A;
+      }
+      .wrap { padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+      h1 { font-size: 14px; margin: 0 0 2px; }
+      p.sub { font-size: 12px; color: #64748B; margin: 0 0 6px; }
+      button {
+        font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+        border-radius: 8px; padding: 9px 12px; display: flex; align-items: center; justify-content: center; gap: 8px;
+      }
+      .primary { background: #2563EB; color: #fff; border: none; }
+      .secondary { background: #fff; color: #0F172A; border: 1px solid #E2E8F0; }
+      #status { font-size: 11px; color: #B91C1C; min-height: 14px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div>
+        <h1>Bug Reporter Assistant</h1>
+        <p class="sub">Record, transcribe, and generate a polished bug report for this page.</p>
+      </div>
+      <button id="openPanel" class="primary">Open Bug Reporter</button>
+      <button id="openSettings" class="secondary">Settings</button>
+      <div id="status"></div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

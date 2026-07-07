@@ -1,0 +1,12 @@
+{
+  "name": "bug-reporter-assistant",
+  "version": "3.1.0",
+  "private": true,
+  "description": "Chrome extension: record a screen bug, transcribe it, and polish it into a clean bug report on-device.",
+  "scripts": {
+    "test": "node test_background.js && node test_content.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}

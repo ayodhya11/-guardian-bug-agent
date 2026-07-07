@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bug Reporter Assistant – Settings</title>
+    <style>
+      :root { color-scheme: light; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; padding: 32px;
+        font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+        background: #F8FAFC; color: #0F172A;
+      }
+      .card {
+        max-width: 480px; margin: 0 auto; background: #fff; border: 1px solid #E2E8F0;
+        border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 16px;
+      }
+      h1 { font-size: 18px; margin: 0; }
+      p.sub { font-size: 13px; color: #64748B; margin: 0; }
+      .field { display: flex; flex-direction: column; gap: 6px; }
+      label { font-size: 13px; font-weight: 600; }
+      .hint { font-size: 11px; color: #94A3B8; }
+      input, select {
+        font-family: inherit; font-size: 13px; padding: 8px 10px;
+        border-radius: 7px; border: 1px solid #E2E8F0; outline: none;
+      }
+      input:focus, select:focus { border-color: #2563EB; }
+      button {
+        font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+        border-radius: 8px; padding: 10px 14px; border: none; background: #2563EB; color: #fff;
+      }
+      button:disabled { background: #94A3B8; cursor: not-allowed; }
+      #saveStatus { font-size: 12px; color: #15803D; min-height: 16px; }
+      a { color: #2563EB; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div>
+        <h1>Bug Reporter Assistant — Settings</h1>
+        <p class="sub">These apply to every bug report generated from the panel.</p>
+      </div>
+
+      <div class="field">
+        <label>Report polishing</label>
+        <p style="margin: 0; font-size: 13px; line-height: 1.5;">
+          Runs entirely on <strong>Chrome's built-in on-device AI</strong> — no API key, no account,
+          no cloud call, no usage limit. If reports aren't getting polished, the on-device model
+          probably isn't downloaded yet:
+        </p>
+        <ol style="margin: 4px 0 0; padding-left: 18px; font-size: 12px; color: #475569; line-height: 1.7;">
+          <li>Go to <code>chrome://flags/#optimization-guide-on-device-model</code>, set it to <strong>Enabled</strong>, relaunch Chrome.</li>
+          <li>Go to <code>chrome://components</code>, find <strong>"Optimization Guide On Device Model"</strong>, click <strong>Check for update</strong> and let it download (a few hundred MB, one-time).</li>
+          <li>Requires a reasonably recent Chrome desktop build and enough free disk space/RAM — availability varies by machine.</li>
+        </ol>
+      </div>
+
+      <div class="field">
+        <label for="language">Spoken language</label>
+        <select id="language">
+          <option value="auto">Auto (English)</option>
+          <option value="english">English</option>
+          <option value="hindi">Hindi</option>
+          <option value="marathi">Marathi</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="environment">Default environment</label>
+        <input type="text" id="environment" placeholder="e.g. Staging, Chrome 126, macOS 14" />
+      </div>
+
+      <div class="field">
+        <label for="appName">Default module / app name</label>
+        <input type="text" id="appName" placeholder="e.g. Checkout flow" />
+      </div>
+
+      <button id="save">Save Settings</button>
+      <div id="saveStatus"></div>
+    </div>
+    <script src="settings.js"></script>
+  </body>
+</html>
