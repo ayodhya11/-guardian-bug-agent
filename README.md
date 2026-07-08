@@ -1,5 +1,11 @@
 # Bug Reporter Assistant — v3.1 (on-device only)
-
+![Chrome Extension](https://img.shields.io/badge/Chrome-Extension-4285F4?logo=googlechrome&logoColor=white)
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-2563EB)
+![Version](https://img.shields.io/badge/version-3.1.0-2563EB)
+![On-device AI](https://img.shields.io/badge/AI-on--device%20%28Gemini%20Nano%29-15803D)
+![No API Key](https://img.shields.io/badge/API%20key-not%20required-15803D)
+![Tests](https://img.shields.io/badge/tests-32%20passing-15803D)
+![Status](https://img.shields.io/badge/status-active-2563EB)
 Record a screen bug, narrate what's wrong, and get back a clean,
 grammatically correct bug report ready to paste into Slack — plus the
 screen recording as a downloadable `.webm` file. Report polishing runs
