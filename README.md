@@ -129,6 +129,4 @@ those after loading the extension.
   converts the blob to a data URL, which has practical size limits in the
   tens-of-MB range.
 - Speech recognition (Web Speech API) is Chrome-desktop only.
-- Downloaded video is `.webm`, not `.mp4` — Chrome's `MediaRecorder` can't
-  natively encode MP4 without a WASM transcoder or backend step (not
-  implemented — say the word if you want this added).
+- Downloaded video is `.webm.
